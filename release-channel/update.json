@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "version": "3.2.9",
-  "packageUrl": "https://github.com/cc652464876/hongguo-desktop/releases/download/v3.2.9/HongguoDesktop_V3.2.9_AppUpdate.zip",
-  "sha256": "5ed3692d3ba6ff36fd2ff6a5d6eba06e2df0b46e6fa9abb0c9bf40e45ef9500b",
-  "bytes": 7060866,
+  "version": "3.2.10",
+  "packageUrl": "https://github.com/cc652464876/hongguo-desktop/releases/download/v3.2.10/HongguoDesktop_V3.2.10_AppUpdate.zip",
+  "sha256": "4ed3c1c33be3f0b4fdeef96b8f0e0b5f7b142be86d9b2f307c76da48a99a8807",
+  "bytes": 7060927,
   "helperSha256": "f60886ddeb34dd584002bd7392c4a535d615f56f1e828ee581a29d1504c6d8e4",
   "files": [
     "app.asar",
