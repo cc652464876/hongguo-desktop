@@ -2,6 +2,18 @@
   "schemaVersion": 1,
   "announcements": [
     {
+      "id": "release-3.2.12",
+      "title": "红果桌面版 V3.2.12 已发布",
+      "summary": "修复 V3.2.11 发布副本中剧集详情回退响应的结构兼容问题。",
+      "body": "红果桌面版 V3.2.12 已发布。\n\n修复 V3.2.11 发布副本中剧集详情回退响应的结构兼容问题。\n\n- 兼容 `multi_video_detail/v1` 返回的 `data[series_id].video_data` 包装结构，修复有效详情被误报为“返回的剧集与请求不一致”。\n- 保留详情返回剧集 ID 校验，继续拒绝错误剧集和结构异常响应。\n- 已用真实剧场分类连续验证 20 个剧集详情，并通过详情、剧场、找剧和播放回归。\n\n本版本用于修复 V3.2.11 发布副本中的详情回退问题。\n\n请点击「查看详情」下载完整程序包。更新前关闭旧版并备份「用户数据」，保留旧版目录。",
+      "source": "红果桌面版 · 版本更新",
+      "level": "info",
+      "popup": true,
+      "publishedAt": "2026-12-22T13:53:07Z",
+      "url": "https://github.com/cc652464876/hongguo-desktop/releases/tag/v3.2.12",
+      "maxVersion": "3.2.11"
+    },
+    {
       "id": "release-3.2.11",
       "title": "红果桌面版 V3.2.11 已发布",
       "summary": "修复剧场、找剧打开剧集详情时的空响应问题。",
