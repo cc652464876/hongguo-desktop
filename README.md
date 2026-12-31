@@ -1,159 +1,357 @@
-# 红果桌面版
+<div align="center">
 
-**找剧 · 双端同步 · 评论互动 · 插帧超分 · 音质增强 · 自定义桌面**
+<!-- 如后续补充浅色版 Banner，仅需替换下方 light 行的 srcset 即可自动适配 GitHub 深浅主题 -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="screenshots/hero-dual-screen.jpg">
+  <source media="(prefers-color-scheme: light)" srcset="screenshots/hero-dual-screen.jpg">
+  <img src="screenshots/hero-dual-screen.jpg" alt="红果桌面版 V5.2.1 双端协同观影与手机局域网遥控" width="100%">
+</picture>
 
-Windows 10/11 x64 · 便携版 · 解压即用
+<h1>红果桌面版</h1>
 
-**[下载最新版本](https://github.com/cc652464876/hongguo-desktop/releases/latest)** · [全部版本](https://github.com/cc652464876/hongguo-desktop/releases) · [问题反馈](https://github.com/cc652464876/hongguo-desktop-feedback/issues)
+<p><strong>Windows 便携影音桌面端 × 原生 Android 局域网遥控副屏，解压即用，大屏看剧、掌上随控。</strong></p>
 
-<table>
-<tr>
-<td width="50%" align="center"><a href="https://youtu.be/tJDsPxPQFvc"><img src="https://i.ytimg.com/vi/tJDsPxPQFvc/hqdefault.jpg" alt="播放红果桌面版操作展示视频" width="100%"></a><br><a href="https://youtu.be/tJDsPxPQFvc"><b>▶ 红果桌面版操作展示</b></a></td>
-<td width="50%" align="center"><a href="https://youtu.be/_b2HWrcXNf8"><img src="https://i.ytimg.com/vi/_b2HWrcXNf8/hqdefault.jpg" alt="播放红果桌面版主题展示视频" width="100%"></a><br><a href="https://youtu.be/_b2HWrcXNf8"><b>▶ 红果桌面版主题展示</b></a></td>
-</tr>
-</table>
+<p>
+  <a href="https://github.com/cc652464876/hongguo-desktop/releases/latest"><strong>下载最新版 V5.2.1</strong></a>
+  &nbsp;·&nbsp;
+  <a href="#快速开始">快速开始</a>
+  &nbsp;·&nbsp;
+  <a href="docs/v5.2.1-evolution.md">V5.2.1 架构演进长文</a>
+  &nbsp;·&nbsp;
+  <a href="#视频演示">视频演示</a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/cc652464876/hongguo-desktop-feedback/issues">问题反馈</a>
+</p>
 
-<sub>点击封面或标题，前往 YouTube 观看完整演示。</sub>
+<p>
+  <a href="https://github.com/cc652464876/hongguo-desktop/releases/latest"><img src="https://img.shields.io/github/v/release/cc652464876/hongguo-desktop?style=flat-square&label=Release&color=e86a2c" alt="Latest Release"></a>
+  <img src="https://img.shields.io/badge/Platform-Windows%2010%2F11%20x64-1f2937?style=flat-square" alt="Windows 10/11 x64">
+  <img src="https://img.shields.io/badge/Android%20Remote-v1.0.40%20(Android%208%2B)-2f855a?style=flat-square" alt="Android Remote v1.0.40">
+  <img src="https://img.shields.io/badge/Portable-Zero%20Dependencies-4b5563?style=flat-square" alt="Portable Zero Dependencies">
+</p>
 
-## 功能：找剧、追剧、互动，一站完成
+</div>
 
-- **双端同步**：登录同一红果账号，同步观看历史、播放进度、收藏与点赞；手机看过，电脑接着看。
-- **找剧与推荐**：剧名 / 演员搜索、题材筛选、排行榜、上新日历；支持真人剧、漫剧、AI 剧等分类。
-- **评论与弹幕**：查看、发布、回复评论；发送弹幕、评论点赞、弹幕点赞；弹幕字号、行数、透明度可调。
-- **收藏与点赞**：收藏剧集、点赞视频，集中查看个人收藏、点赞与历史记录。
-- **追更与预约**：追更剧集、预约新剧，接收更新与上线提醒；查看演员 / 出品方主页及作品，支持关注。
-- **独立播放器**：播放与浏览分窗；选集、倍速、画质切换、连续播放、断点续播、全屏、置顶、窗口吸附。
-- **本地与下载**：批量下载、离线观看、直接打开本地视频、添加片库文件夹、最近播放与进度记忆。
-- **快捷操作**：自定义快捷键、互动按钮显隐、清屏、窗口锁定、摸鱼隐藏、复制分享链接。
+---
 
-> 双端同步需登录同一账号并开启「启用账号」；同步与互动以账号权限及上游接口实际返回为准。
+## 快速开始
 
-![播放器界面轮播展示](screenshots/player-interface.gif)
+全量运行组件（Electron、CPython、FFmpeg、NVEncC 与专用解码器）已随包内置，**无需配置任何系统环境**。
 
-<sub><b>播放器界面展示</b> · 选集、评论、弹幕与播放设置。</sub>
+### 1. 桌面端：3 步解压即用
 
-<table>
-<tr>
-<td width="50%"><img src="screenshots/player-episodes.jpg" alt="独立播放器：播放画面与选集面板" width="100%"><br><sub><b>独立播放 · 同屏选集</b></sub></td>
-<td width="50%"><img src="screenshots/player-comments.jpg" alt="播放中查看评论与回复" width="100%"><br><sub><b>评论互动 · 边看边聊</b></sub></td>
-</tr>
-<tr>
-<td width="50%"><img src="screenshots/search-dark.jpg" alt="剧名与演员搜索、题材筛选" width="100%"><br><sub><b>搜索筛选 · 按喜好找剧</b></sub></td>
-<td width="50%"><img src="screenshots/release-calendar-dark.jpg" alt="上新日历与新剧预约" width="100%"><br><sub><b>上新日历 · 预约追更</b></sub></td>
-</tr>
-</table>
+1. 前往 [**Releases 最新版本**](https://github.com/cc652464876/hongguo-desktop/releases/latest) 下载 `HongguoDesktop_V5.2.1_Windows_x64.zip`（可选同时下载同名 `.sha256`）。
+2. 将压缩包**完整解压**至任意可写目录（如 `D:\Apps\HongguoDesktop`），切勿在压缩包内直接运行或单独移动 EXE。
+3. 双击 `红果桌面版.exe` 启动；如需校验随目录组件完整性，可运行以下 PowerShell 命令或双击 `环境检查.cmd`：
 
-## 影音：画面更清晰，运动更流畅，对白更好听
+```powershell
+# 1. 可选：校验下载包 SHA256
+Get-FileHash .\HongguoDesktop_V5.2.1_Windows_x64.zip -Algorithm SHA256
 
-### 两项 NVIDIA 技术
+# 2. 解压并启动桌面端
+Expand-Archive .\HongguoDesktop_V5.2.1_Windows_x64.zip -DestinationPath D:\Apps\HongguoDesktop
+Start-Process D:\Apps\HongguoDesktop\红果桌面版.exe
+```
 
-- **NVIDIA 光流插帧（FRUC）**：生成中间帧，输出双倍帧率，例如 30 → 60 fps；改善运动流畅度。
-- **NVIDIA RTX 视频超分辨率（VSR）**：AI 放大视频、改善细节；提供 **1～4 档**，档位越高，显卡负载通常越大。
+### 2. 手机遥控端：3 步局域网直连
 
-> **显卡支持要求**：FRUC 需要支持 NVIDIA 光流的 Turing 或更新架构显卡；VSR 需要受支持的 NVIDIA RTX 显卡（RTX 20 系列及更新型号）。两项功能均需兼容驱动、运行库及足够的 GPU 性能，AMD / Intel 显卡不能使用这两项 NVIDIA 增强。
->
-> **使用方法**：播放器设置选择 **FFmpeg → 确认**，再开启「视频插帧」或「视频超分」。本程序插帧适用于像素量不超过 1920×1080、原始帧率低于 60 fps 的片源；具体可用性以面板提示为准。
->
-> **出现卡顿、丢帧、黑屏或无法播放时，请主动关闭插帧和超分，并降低其他增强设置。** 普通播放、一般画面处理与音频增强不要求 NVIDIA 显卡。
+1. 在 [**Releases**](https://github.com/cc652464876/hongguo-desktop/releases/latest) 下载并安装配套原生安卓应用 `HongguoRemote_V1.0.40_Android.apk`（支持 Android 8.0 及以上）。
+2. 在电脑端打开 **设置 → 手机遥控** 并开启服务（默认关闭，仅在局域网按需启用）。
+3. 确保手机与电脑处于同一局域网，打开手机端**扫码配对**或输入 **6 位一次性配对码**，即可一步直连。
 
-<sub>驱动参考：FRUC ≥ 528.24，VSR ≥ 550.58；建议使用稳定版新驱动。硬件与驱动要求见 <a href="https://github.com/rigaya/NVEnc/blob/9.40/NVEncC_Options.en.md">NVEncC 9.40 文档</a>。实时效果取决于片源与显卡性能。</sub>
+> [!TIP]
+> **升级提示**：V3.2.8 及以上版本支持在程序内「设置 → 关于与反馈 → 检查更新」**一键增量下载更新**；使用完整包覆盖升级前，请先关闭旧版并备份程序目录下的 `用户数据` 文件夹。
 
-### 画面处理
+---
 
-- **Anime4K 动画修复**：画面修复 / 柔和修复 / 保真放大 **3 种模式**，速度优先 / 画质优先 **2 档策略**。
-- **3 种锐化算法**：Unsharp、CAS、OpenCL Unsharp，按片源与性能选择。
-- **画面清理与质感**：消除色带、去压缩块、胶片颗粒、胶片质感；质感强度 **0～30** 可调。
-- **显示适配**：去黑边、填充画面、原始比例与全屏显示。
+## 核心特性
 
-### 音质增强
+### 1. 双端协同：手机掌上选片，电脑大屏零打扰
 
-- **响度均衡**：减轻片段间忽大忽小的音量差异。
-- **对话增强**：突出对白清晰度，使用双声道输出。
-- **3 种均衡预设**：低音增强、人声增强、高音增强；也可关闭，保留原声。
-- **音轨与声道**：切换可用音轨；默认音道 / 双声道 / 单声道立体声处理。
+专为客厅大屏与沙发追剧打造的原生 Android 伴随副屏（Kotlin + Material Design 3）。手机独立浏览剧场、检索演员、翻看数百集选集、发弹幕与刷评论——**整个选片过程与电脑主界面完全解耦，不会打断正在播放的任何一帧画面**。
 
-### 解码与兼容
-
-- **3 类可选解码程序**：Electron 内置、FFmpeg Full、WASM；另有自动选择。
-- **GPU 硬解 / CPU 软解 / 自动解码**：按设备与片源选择；WASM 仅 CPU。
-- **FFmpeg Full**：随包提供完整解码与滤镜组件，支持 H.264、HEVC 等常见编码及本地视频；另含 **ByteVC2 专用软件解码**。
-- **自动恢复**：不兼容的增强或解码组合可尝试降级，成功出画后保存可用设置；播放器显示实际解码方式与掉帧信息。
+- **完整播控闭环**：播放/暂停、上下集、快退/快进（3s–30s 自定义步长）、倍速、1080p 画质切换、清屏、锁定比例与窗口控制；原生支持**手机侧边物理音量键**直接调节电脑音量。
+- **双模无感直连**：支持扫码配对与局域网 UDP 自动发现 + 数字配对，网关自动过滤 `WSL` / `VMware` / `Clash` 等虚拟网卡，兼容「电脑网线 + 手机 Wi-Fi」。
+- **轻量省流与安全隔离**：不传输音视频流、不暴露任何账号凭据；封面经服务端缩略图压缩后体积缩小 **6.0 倍**（`106.5 KB → 17.7 KB`），滑动选片轻快省流。
 
 <table>
 <tr>
-<td width="50%"><img src="screenshots/player-settings.jpg" alt="播放器设置：解码、画面处理与音频增强" width="100%"><br><sub><b>解码 · 插帧 · 超分 · 音频增强</b></sub></td>
-<td width="50%"><img src="screenshots/enhancement-comparison.svg" alt="配图预留：同帧原画与增强画面对比，标注参数和显卡" width="100%"><br><sub><b>增强前后对比（配图待补）</b></sub></td>
-</tr>
-</table>
-
-## 外观：21 个主题、9 种动效，DIY 你的追剧桌面
-
-### 21 个内置主题 · 42 组深浅配色
-
-**浅色 / 深色 / 跟随系统**，每个主题均提供深浅两套配色。
-
-- **默认、绯霞、暖砂、绝对、Ayu、猫布奇诺、德古拉**
-- **常青森林、GitHub、Gruvbox、Linear、龙虾、东京之夜、材质**
-- **Monokai、北欧、Notion、一、玫瑰松、日光、Codex**
-
-![21 个主题的浅色与深色切换展示](screenshots/themes-light-dark.gif)
-
-<sub><b>全部主题切换展示</b> · 21 个主题，42 组浅色 / 深色配色。</sub>
-
-### 9 种动态背景特效
-
-**星空穿梭 · 圆圈粒子 · 群鸟飞翔 · 蝴蝶飞舞 · 烟花绽放 · 鼠标流体 · 粒子海浪 · 车流光轨 · 数字火焰**
-
-- **按需选用**：一次开启一种动效，可随时关闭。
-- **动效调节**：支持透明度、速度等参数；鼠标流体使用自身交互规则。
-- **专属参数**：粒子海浪 **4 档浪况**，车流光轨 **6 档曝光**，数字火焰可调燃烧量。
-
-### 不止换肤，还能自由搭配
-
-- **自定义颜色**：独立调整主色、背景色、文字色；支持色值输入、选色面板、屏幕吸色。
-- **自定义壁纸**：使用本地图片作为程序背景，调整图片透明度与背景颜色。
-- **自定义字体与图标**：分别选择常规 / 粗体字体，替换程序图标；默认图标随主题变色。
-- **统一界面**：主窗口、独立播放器及选集、评论、菜单跟随主题；主题与深浅模式分别保存自定义颜色。
-
-<table>
-<tr>
-<td width="50%"><img src="screenshots/wallpaper-light.jpg" alt="浅色主题搭配自定义壁纸" width="100%"><br><sub><b>浅色主题 + 自定义壁纸</b></sub></td>
-<td width="50%"><img src="screenshots/wallpaper-dark.jpg" alt="深色主题搭配自定义壁纸" width="100%"><br><sub><b>深色主题 + 自定义壁纸</b></sub></td>
-</tr>
-<tr>
-<td colspan="2"><img src="screenshots/appearance-settings.jpg" alt="外观设置：主题、字体、图标、动效、壁纸" width="100%"><br><sub><b>配色 · 字体 · 图标 · 壁纸 · 动效</b></sub></td>
-</tr>
-<tr>
-<td colspan="2"><img src="screenshots/effects-overview.svg" alt="配图预留：9 种动态背景特效，建议制作 3×3 对照图或动图" width="100%"><br><sub><b>9 种动态背景特效（配图待补）</b></sub></td>
+<td width="25%" align="center"><img src="screenshots/remote-player-control.jpg" alt="手机端播放控制主面板" width="100%"><br><sub><b>掌上播控面板</b><br>进度 · 音量 · 解码摘要</sub></td>
+<td width="25%" align="center"><img src="screenshots/remote-theater.jpg" alt="手机端剧场独立选片" width="100%"><br><sub><b>独立逛剧场</b><br>搜剧选片不打断大屏</sub></td>
+<td width="25%" align="center"><img src="screenshots/remote-episodes.jpg" alt="手机端剧集详情与 180 集选集" width="100%"><br><sub><b>百集抽屉选集</b><br>详情 · 剧评 · 一键投播</sub></td>
+<td width="25%" align="center"><img src="screenshots/remote-danmaku.jpg" alt="手机端实时弹幕互动" width="100%"><br><sub><b>实时弹幕互动</b><br>点赞 · 回复 · 加一 · 发弹幕</sub></td>
 </tr>
 </table>
 
 <details>
-<summary>更多界面：弹幕、排行榜、本地片库、剧集详情</summary>
+<summary>展开查看手机遥控器更多界面（更多控制抽屉、评论表情键盘、扫码/数字配对、遥控设置）</summary>
+
+<br>
 
 <table>
 <tr>
-<td width="50%"><img src="screenshots/player-danmaku.jpg" alt="弹幕显示与播放控制" width="100%"><br><sub><b>弹幕与播放控制</b></sub></td>
-<td width="50%"><img src="screenshots/rankings-light.jpg" alt="排行榜" width="100%"><br><sub><b>排行榜</b></sub></td>
-</tr>
-<tr>
-<td width="50%"><img src="screenshots/local-library-dark.jpg" alt="本地片库与最近播放" width="100%"><br><sub><b>本地片库 · 最近播放</b></sub></td>
-<td width="50%"><img src="screenshots/series-detail.jpg" alt="剧集详情与选集" width="100%"><br><sub><b>剧集详情 · 演员 · 选集</b></sub></td>
+<td width="25%" align="center"><img src="screenshots/remote-more-controls.jpg" alt="手机端更多功能抽屉" width="100%"><br><sub><b>更多控制抽屉</b><br>画质 · 清屏 · 窗口 · 受控关机</sub></td>
+<td width="25%" align="center"><img src="screenshots/remote-comments.jpg" alt="手机端评论与原生表情键盘" width="100%"><br><sub><b>评论与表情</b><br>手机输入法畅快互动</sub></td>
+<td width="25%" align="center"><img src="screenshots/remote-pairing.jpg" alt="手机端扫码与局域网数字配对" width="100%"><br><sub><b>双模局域网配对</b><br>扫码直连 · 数字配对</sub></td>
+<td width="25%" align="center"><img src="screenshots/remote-settings.jpg" alt="手机端主题同步与遥控交互设置" width="100%"><br><sub><b>偏好与同步设置</b><br>侧键调音量 · 主题同步 · WOL</sub></td>
 </tr>
 </table>
 
 </details>
 
-## 下载与运行
+---
 
-1. [下载 Windows x64 ZIP](https://github.com/cc652464876/hongguo-desktop/releases/latest)，完整解压到可写位置。
-2. 双击 `红果桌面版.exe`。保留整个文件夹，不要单独移动 EXE 或在压缩包内运行。
-3. 按需登录；找剧与在线播放需联网，已下载视频可离线观看。
+### 2. 桌面端沉浸观影：找剧、独立播放、云端同步一站完成
 
-- **运行组件已内置**：无需另装 Python、Node.js 或 FFmpeg。
-- **默认数据**：程序目录下 `用户数据`；机型数据保存在 `.device-profiles` 子目录。
-- **默认下载**：`用户数据/downloads`，可在设置中更改。
-- **干净发布包**：不包含已有账号、设备身份、观看记录、缓存或调试日志。
-- **完整性检查**：Release 附带 `.sha256`；解压后可运行 `环境检查.cmd`。
-- **反馈**：「设置 → 关于与反馈」，或前往 [问题反馈仓库](https://github.com/cc652464876/hongguo-desktop-feedback/issues)。
-- **第三方许可**：随程序包保留在各组件目录中。
+- **双端账号同步**：登录同一红果账号即可同步观看历史、播放进度、收藏与点赞；手机看过，电脑无缝续看。
+- **全维找剧与追更**：支持剧名/演员搜索、题材筛选、排行榜、上新日历与新剧预约，涵盖真人剧、漫剧、AI 剧等分类。
+- **独立双窗播放**：浏览与播放彻底分窗；支持同屏选集、断点续播、倍速、画质切换、置顶、窗口吸附、摸鱼隐藏与自定义快捷键。
+- **离线下载与本地片库**：支持剧集批量下载离线观看、视频静帧 PNG 导出、导入本地片库文件夹与最近播放进度记忆。
+
+<div align="center">
+  <img src="screenshots/player-interface.gif" alt="桌面端独立播放器界面轮播展示" width="100%">
+  <br>
+  <sub><b>桌面端独立播放器界面轮播</b> · 选集面板、评论区、实时弹幕与播放设置一站触达</sub>
+</div>
+
+<br>
+
+<table>
+<tr>
+<td width="50%" align="center"><img src="screenshots/player-episodes.jpg" alt="独立播放器：播放画面与选集面板" width="100%"><br><sub><b>独立播放 · 同屏选集</b></sub></td>
+<td width="50%" align="center"><img src="screenshots/player-comments.jpg" alt="播放中查看评论与回复" width="100%"><br><sub><b>评论互动 · 边看边聊</b></sub></td>
+</tr>
+<tr>
+<td width="50%" align="center"><img src="screenshots/search-dark.jpg" alt="剧名与演员搜索、题材筛选" width="100%"><br><sub><b>搜索筛选 · 题材与演员检索</b></sub></td>
+<td width="50%" align="center"><img src="screenshots/release-calendar-dark.jpg" alt="上新日历与新剧预约" width="100%"><br><sub><b>上新日历 · 预约追更</b></sub></td>
+</tr>
+</table>
+
+---
+
+### 3. 硬件级影音增强与全栈解码管线
+
+针对大屏观影与低码率片源深度打磨，集成 **D3D11 共享纹理低开销渲染管线** 与 **NVIDIA 硬件 AI 增强**，同时提供 FFmpeg Full 全编码高兼容与 ByteVC2 专用软解兜底。
+
+| 能力维度 | 核心特性与可调参数 | 适用场景 |
+| :--- | :--- | :--- |
+| **NVIDIA 光流插帧（FRUC）** | 硬件光流生成中间帧，输出双倍帧率（如 `30 → 60 fps`），改善动态拖影 | ≤ 1080p 且低于 60 fps 片源，需 Turing 及更新 N 卡 |
+| **NVIDIA RTX 超分（VSR）** | AI 实时放大视频并重构纹理细节，提供 **1～4 档** 强度可调 | 低分辨率片源放大至 2K/4K 大屏，需 RTX 20 系列及更新显卡 |
+| **画面修复与质感** | **Anime4K**（3 模式 × 2 策略）、3 种锐化（Unsharp / CAS / OpenCL）、去色带、去压缩块、胶片质感（0～30）、去黑边与比例锁定 | 漫剧/动画修复、清晰度微调与黑边裁剪 |
+| **音质增强与音轨** | 响度均衡、对话增强（突出人声对白）、3 种均衡预设（低音/人声/高音）、多音轨与声道切换 | 消除片段音量起伏、增强对白清晰度 |
+| **多路解码与自动恢复** | 支持 **Electron 内置 / FFmpeg Full / WASM** 与 GPU 硬解 / CPU 软解，内置 **ByteVC2 专用解码**；不兼容组合自动降级恢复 | 兼顾极限画质与老旧设备高兼容播放 |
+
+> [!IMPORTANT]
+> **NVIDIA 增强使用要求**：FRUC 需 Turing 及更新架构（驱动参考 ≥ 528.24），RTX VSR 需 RTX 20 系列及更新显卡（驱动参考 ≥ 550.58）；AMD / Intel 显卡不支持这两项 NVIDIA 增强。开启路径：**播放器设置 → 解码选择 FFmpeg → 确认**，随后按需开启插帧或超分；如出现卡顿或掉帧请主动关闭或降档。普通播放与常规音画增强不限显卡品牌。
+
+<div align="center">
+  <img src="screenshots/player-settings.jpg" alt="桌面端播放器设置：解码、FRUC 插帧、RTX VSR 超分与音频增强" width="88%">
+  <br>
+  <sub><b>播放器增强控制面板</b> · 实时切换解码管线、FRUC 插帧、RTX VSR 超分与音画滤镜</sub>
+</div>
+
+---
+
+### 4. 外观定制：21 套主题 × 9 种动效，DIY 专属追剧桌面
+
+内置 **21 套主题（42 组深浅配色）**，支持浅色 / 深色 / 跟随系统；主窗口、独立播放器、选集、评论与菜单全界面视觉统一，并同步传递至手机遥控端配色。支持自定义主色/背景色/文字色（含屏幕吸色）、本地壁纸、常规/粗体字体与替换程序图标。
+
+<div align="center">
+  <img src="screenshots/themes-light-dark.gif" alt="21 套内置主题 42 组深浅配色切换展示" width="100%">
+  <br>
+  <sub><b>21 套主题 · 42 组深浅配色切换演示</b></sub>
+</div>
+
+<br>
+
+<table>
+<tr>
+<td width="50%" align="center"><img src="screenshots/wallpaper-light.jpg" alt="浅色主题搭配自定义壁纸" width="100%"><br><sub><b>浅色主题 + 自定义壁纸</b></sub></td>
+<td width="50%" align="center"><img src="screenshots/wallpaper-dark.jpg" alt="深色主题搭配自定义壁纸" width="100%"><br><sub><b>深色主题 + 自定义壁纸</b></sub></td>
+</tr>
+<tr>
+<td colspan="2" align="center"><img src="screenshots/appearance-settings.jpg" alt="外观设置：主题、字体、图标、动效、壁纸" width="100%"><br><sub><b>全维外观自定义</b> · 配色 · 字体 · 图标 · 壁纸 · 9 种动态背景特效</sub></td>
+</tr>
+</table>
+
+<details>
+<summary>展开查看完整主题/动效清单与更多桌面界面（弹幕、排行榜、本地片库、剧集详情）</summary>
+
+<br>
+
+- **21 套内置主题**：默认、绯霞、暖砂、绝对、Ayu、猫布奇诺、德古拉、常青森林、GitHub、Gruvbox、Linear、龙虾、东京之夜、材质、Monokai、北欧、Notion、一、玫瑰松、日光、Codex。
+- **9 种动态背景特效**：星空穿梭、圆圈粒子、群鸟飞翔、蝴蝶飞舞、烟花绽放、鼠标流体、粒子海浪（4 档浪况）、车流光轨（6 档曝光）、数字火焰（燃烧量可调），按需开启并可随时关闭。
+
+<table>
+<tr>
+<td width="50%" align="center"><img src="screenshots/player-danmaku.jpg" alt="桌面端弹幕显示与播放控制" width="100%"><br><sub><b>弹幕显示与播放控制</b></sub></td>
+<td width="50%" align="center"><img src="screenshots/rankings-light.jpg" alt="桌面端排行榜" width="100%"><br><sub><b>多维热播排行榜</b></sub></td>
+</tr>
+<tr>
+<td width="50%" align="center"><img src="screenshots/local-library-dark.jpg" alt="桌面端本地片库与最近播放" width="100%"><br><sub><b>本地片库 · 最近播放</b></sub></td>
+<td width="50%" align="center"><img src="screenshots/series-detail.jpg" alt="桌面端剧集详情与选集" width="100%"><br><sub><b>剧集详情 · 演员 · 选集</b></sub></td>
+</tr>
+</table>
+
+</details>
+
+---
+
+### 5. V5.2.1 性能与数据治理实测基准
+
+V5.2.1 完成了跨端共享 **LRU + Singleflight 单飞缓存**、锁与网络 I/O 分离、`StorageJanitor` 生命周期治理与全仓架构重构。以下为隔离环境与真实联网验收实测指标（详见 [V5.2.1 架构演进长文](docs/v5.2.1-evolution.md)）：
+
+| 评测维度 | 优化前 / 基线 | V5.2.1 实测表现 | 对应的日常观影体验 |
+| :--- | :--- | :--- | :--- |
+| **剧场列表热命中** | `6,033.8 ms` | **`0.7 ms`**（**提速 8,619×**） | 切换频道与栏目几乎零等待 |
+| **660 集大剧详情热命中** | `20,867 ms` | **`11.7 ms`**（**提速 1,783×**） | 数百集选集目录瞬时展开，双端共享结果 |
+| **弹幕窗口热命中** | `1,244 ms` | **`0.1 ms`** | 电脑播剧、手机同看弹幕，零额外上游请求 |
+| **历史进度单行存储** | 最高 `~470 KB` | **`2,745 B`**（**瘦身 99.4%**） | 追剧数月翻页与 SQLite WAL 写入依然轻快 |
+| **在线热清理缓存** | 需手动排查 / 重启 | **`24.9 ms` 免重启热清理** | 随手释放缓存空间，历史、收藏、点赞与下载 **100% 保留** |
+| **手机遥控封面体积** | `106.5 KB` | **`17.7 KB`**（**缩小 6.0×**） | 局域网滑图轻快省流，不传音视频流 |
+| **全栈交付质量防线** | — | **1,690+ 项**自动化校验 + **3,824 文件** SHA256 | 后端、网关、桌面 UI、Android 端全栈覆盖核验 |
+
+---
+
+### 视频演示
+
+<table>
+<tr>
+<td width="50%" align="center"><a href="https://youtu.be/tJDsPxPQFvc"><img src="https://i.ytimg.com/vi/tJDsPxPQFvc/hqdefault.jpg" alt="播放红果桌面版操作展示视频" width="100%"></a><br><a href="https://youtu.be/tJDsPxPQFvc"><b>▶ 红果桌面版操作展示（YouTube）</b></a></td>
+<td width="50%" align="center"><a href="https://youtu.be/_b2HWrcXNf8"><img src="https://i.ytimg.com/vi/_b2HWrcXNf8/hqdefault.jpg" alt="播放红果桌面版主题展示视频" width="100%"></a><br><a href="https://youtu.be/_b2HWrcXNf8"><b>▶ 21 套主题切换展示（YouTube）</b></a></td>
+</tr>
+</table>
+
+---
+
+## 系统架构
+
+红果桌面版采用 **「桌面展示层 — 主进程安全网关 — 本机回环业务后端 — 独立硬件渲染管线」** 四层解耦架构；手机遥控端仅通过局域网受控网关交互，绝不触碰媒体流或上游账号凭据。
+
+<!-- 架构图展示位：当前使用 GitHub 原生 Mermaid 实时渲染；如后续导出自定义高清 SVG/PNG，可替换为 <picture> 图片位 -->
+
+```mermaid
+flowchart TB
+    subgraph MOBILE["Android 原生遥控端 (Kotlin · M3 · v1.0.40)"]
+        MUI["剧场选片 / 播控面板 / 弹幕评论 / 离线目录缓存"]
+        MNET["UDP 局域网发现 · 扫码/PIN 配对 · HMAC 挑战鉴权"]
+        MUI <--> MNET
+    end
+
+    subgraph ELECTRON["Windows 桌面端 (Electron 44.5.1 · React)"]
+        subgraph UI["桌面视图层 (独立双窗)"]
+            MAINWIN["主浏览窗口 (剧场 / 搜索 / 日历 / 21 主题)"]
+            PLAYWIN["独立播放窗口 (轻量 DOM 弹幕池 / D3D11 共享纹理)"]
+        end
+        subgraph MAINPROC["Electron 主进程 (唯一外部入口)"]
+            GW["局域网遥控网关 (默认关闭 · 虚拟网卡过滤 · 禁暴露 /media/)"]
+            IPC["IPC / 窗口编排 / 程序内增量更新助手"]
+        end
+        MAINWIN <--> IPC
+        PLAYWIN <--> IPC
+        GW <--> IPC
+    end
+
+    subgraph PYTHON["Python 3.12 本机业务后端 (严格绑定 127.0.0.1)"]
+        CACHE["跨端共享 LRU + Singleflight 单飞缓存"]
+        GATE["UpstreamGate 分车道闸门 (匿名取流 / 账号同步 / Pillow 缩略图)"]
+        STORE["SQLite WAL + StorageJanitor (T0–T3 生命周期治理 / 24.9ms 热清理)"]
+        CACHE <--> GATE
+        GATE <--> STORE
+    end
+
+    subgraph MEDIA["本地媒体代理与硬件解码增强管线 (仅 127.0.0.1)"]
+        PROXY["本地媒体代理 (解密 / 预热 / 分段调度)"]
+        DEC["FFmpeg 9.0.2 Full · ByteVC2 软解 · frame-host"]
+        GPU["NVEncC 9.40 (NVIDIA RTX VSR 超分 · FRUC 光流插帧)"]
+        PROXY --> DEC --> GPU
+    end
+
+    MNET <-->|"局域网 JSON + 压缩缩略图 (HTTP / WebSocket)"| GW
+    IPC <-->|"本机回环 RPC (127.0.0.1)"| CACHE
+    GATE --> PROXY
+    GPU -->|"D3D11 Shared Texture / 本地流"| PLAYWIN
+```
+
+<div align="center">
+  <sub><b>红果桌面版 V5.2.1 双端协同与全栈系统架构图</b> · 严格区分局域网控制面与本机回环数据面</sub>
+</div>
+
+### 核心模块流转与安全边界
+
+1. **双端互为加速的请求编排**：电脑端与手机端共用同一 Python 后端的 **LRU + Singleflight 单飞缓存**；电脑播放时已拉取的选集与当前弹幕窗口，手机打开瞬间毫秒级命中，零重复上游请求。`UpstreamGate` 将前台交互、常规浏览与后台预取分车道调度，锁不跨网络 I/O。
+2. **严格的网络与凭据隔离**：Python 后端与本地媒体代理始终仅绑定 `127.0.0.1`，绝不对外监听；局域网服务由 Electron 主进程统一收口且**默认关闭**，手机端永不接触音视频流地址、上游 Cookie、Token 或设备签名。
+3. **T0–T3 数据分层治理**：观看历史、收藏、点赞、本地下载视频及账号偏好划为 **T0 核心资产**（永不自动淘汰、手动清缓存绝不触碰）；封面缓存、浏览快照与孤儿临时文件由 `StorageJanitor` 在线回收，保障软件长期运行不臃肿。
+
+---
+
+## 文档与进阶配置
+
+- **版本深度解读**：[《从“更流畅”到“越级体验”：红果桌面版 V5.2.1 全栈架构重塑与双端联动详解》](docs/v5.2.1-evolution.md)
+- **播放链路回顾**：[《红果桌面版 V3.2.6：为更稳定、更流畅的观看体验》](docs/v3.2.6-experience.md)
+- **版本下载归档**：[全部历史版本与校验文件（Releases）](https://github.com/cc652464876/hongguo-desktop/releases)
+- **问题反馈通道**：[红果桌面版公开问题反馈仓库](https://github.com/cc652464876/hongguo-desktop-feedback/issues)
+
+<details>
+<summary>发布包附件说明（完整包 / 增量更新包 / Android APK）</summary>
+
+<br>
+
+每次正式发布均附带同名 `.sha256` 校验文件，不包含任何个人账号、设备身份、观看记录或调试日志：
+
+| 文件名 | 大小参考 | 适用场景 |
+| :--- | :--- | :--- |
+| `HongguoDesktop_V5.2.1_Windows_x64.zip` | ~682 MB | 首次安装、跨大版本完整部署，或运行时组件升级时的便携完整包 |
+| `HongguoDesktop_V5.2.1_AppUpdate.zip` | ~7.0 MB | V3.2.8+ 已安装用户的程序内轻量增量更新包（仅更新自有程序文件） |
+| `HongguoRemote_V1.0.40_Android.apk` | ~2.1 MB | 配套原生 Android 局域网遥控器（已启用 R8 混淆与独立持久化正式签名） |
+
+</details>
+
+<details>
+<summary>内置便携运行时与组件版本清单</summary>
+
+<br>
+
+| 组件 | 版本 | 用途与说明 |
+| :--- | :--- | :--- |
+| **Electron** | `44.5.1` | 桌面主进程、独立双窗渲染、局域网遥控网关与 D3D11 共享纹理宿主 |
+| **CPython** | `3.12.15` | 本机回环业务后端、Singleflight 缓存、SQLite WAL 治理与 Pillow 缩略图压缩 |
+| **Koffi** | `2.16.3` | 高性能原生 FFI 桥接组件 |
+| **FFmpeg / ffprobe** | `9.0.2 Full` | 全编码高兼容音视频解码、滤镜增强、静帧导出与媒体处理 |
+| **ByteVC2 解码器** | `9.0.2-bvc2` | ByteVC2 专用软件解码兜底组件 |
+| **NVEncC** | `9.40` | NVIDIA 硬件编解码、RTX VSR 视频超分与 FRUC 光流插帧 |
+| **Android Remote** | `1.0.40` | Kotlin 原生遥控副屏（`minSdk 26` / `targetSdk 35` / OkHttp 4 / ZXing） |
+
+</details>
+
+<details>
+<summary>本地数据目录、多机型隔离与缓存清理规则</summary>
+
+<br>
+
+- **默认数据目录**：位于程序根目录 `用户数据`，完全便携；在「设置 → 播放与运行 → 机型选择」切换模拟机型时，各机型数据独立存放于 `用户数据/.device-profiles/<机型>`，互不干扰。
+- **共享下载库**：所有机型共用下载目录（默认 `用户数据/downloads`，可自定义）与独立下载库 `用户数据/download-library.db`；重置设备不会删除已下载视频或下载记录。
+- **在线热清理边界**：执行缓存清理仅清理可再生封面缓存、浏览快照与临时静帧，**100% 保留观看历史、收藏、点赞、离线下载与账号配置**。
+- **离线观看**：找剧、同步与在线播放需联网；已下载视频与本地导入片库支持离线观看。
+
+</details>
+
+---
+
+## 反馈与致谢
+
+### 问题反馈
+
+推荐直接在软件内进入 **设置 → 关于与反馈** 填写内容并点击「在 GitHub 提交」（自动预填软件与系统版本，不会上传敏感信息），或前往 [**问题反馈仓库**](https://github.com/cc652464876/hongguo-desktop-feedback/issues) 新建 Issue。
+
+> [!CAUTION]
+> 问题反馈区公开可见，提交截图或日志时请**切勿包含密码、验证码、Cookie、Token、设备身份或签名播放地址**。
+
+### 开源致谢与第三方许可
+
+本项目的构建与播放能力得益于以下优秀开源项目与工具（完整许可证随发布包保留在对应组件目录中）：
+
+- [Electron](https://github.com/electron/electron) · [python-build-standalone](https://github.com/astral-sh/python-build-standalone) · [FFmpeg](https://ffmpeg.org/) · [NVEnc](https://github.com/rigaya/NVEnc) · [Koffi](https://koffi.dev/)
+- APP 播放鉴权技术参考与致谢：[N3urda/hongguoTV](https://github.com/N3urda/hongguoTV) · [zfdang/hongguo-open-player](https://github.com/zfdang/hongguo-open-player)
+
+<sub>本仓库用于红果桌面版便携程序发布、版本说明与更新通道维护；第三方运行组件均遵循其各自原有开源协议分发。</sub>
