@@ -1,13 +1,29 @@
+<a id="视频演示"></a>
+
+<table>
+<tr>
+<td width="50%" align="center">
+  <a href="https://youtu.be/tJDsPxPQFvc"><img src="screenshots/video-demo-operation.jpg" alt="点击观看红果桌面版操作展示视频（YouTube）" width="100%"></a>
+  <br>
+  <a href="https://youtu.be/tJDsPxPQFvc"><b>▶ 红果桌面版操作展示（YouTube）</b></a>
+</td>
+<td width="50%" align="center">
+  <a href="https://youtu.be/_b2HWrcXNf8"><img src="screenshots/video-demo-themes.jpg" alt="点击观看 21 套主题切换展示视频（YouTube）" width="100%"></a>
+  <br>
+  <a href="https://youtu.be/_b2HWrcXNf8"><b>▶ 21 套主题切换展示（YouTube）</b></a>
+</td>
+</tr>
+</table>
+
 <div align="center">
 
-<!-- 如后续补充浅色版 Banner，仅需替换下方 light 行的 srcset 即可自动适配 GitHub 深浅主题 -->
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="screenshots/hero-dual-screen.jpg">
-  <source media="(prefers-color-scheme: light)" srcset="screenshots/hero-dual-screen.jpg">
-  <img src="screenshots/hero-dual-screen.jpg" alt="红果桌面版 V5.2.1 双端协同观影与手机局域网遥控" width="100%">
-</picture>
+<br>
 
-<h1>红果桌面版</h1>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="screenshots/readme-title-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="screenshots/readme-title-light.svg">
+  <img src="screenshots/readme-title-light.svg" alt="红果桌面版 V5.2.1" width="100%">
+</picture>
 
 <p><strong>Windows 便携影音桌面端 × 原生 Android 局域网遥控副屏，解压即用，大屏看剧、掌上随控。</strong></p>
 
@@ -15,6 +31,8 @@
   <a href="https://github.com/cc652464876/hongguo-desktop/releases/latest"><strong>下载最新版 V5.2.1</strong></a>
   &nbsp;·&nbsp;
   <a href="#快速开始">快速开始</a>
+  &nbsp;·&nbsp;
+  <a href="#界面一览">界面一览</a>
   &nbsp;·&nbsp;
   <a href="docs/v5.2.1-evolution.md">V5.2.1 架构演进长文</a>
   &nbsp;·&nbsp;
@@ -30,7 +48,39 @@
   <img src="https://img.shields.io/badge/Portable-Zero%20Dependencies-4b5563?style=flat-square" alt="Portable Zero Dependencies">
 </p>
 
+<br>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="screenshots/readme-highlights-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="screenshots/readme-highlights-light.svg">
+  <img src="screenshots/readme-highlights-light.svg" alt="核心卖点：红果APP、PC端、遥控器三端同步；手机局域网远程遥控；实时弹幕互动；评论点赞收藏；掌上选片不打扰大屏；RTX超分与光流插帧；Anime4K增强；1080p全解码；独立双窗置顶摸鱼；离线下载与本地片库；搜索排行追更；21套主题9种动效；解压即用零依赖；毫秒切剧与免重启热清缓存" width="100%">
+</picture>
+
 </div>
+
+<a id="界面一览"></a>
+
+<table>
+<tr>
+<td colspan="2" align="center">
+  <img src="screenshots/showcase-pc-main.jpg" alt="红果桌面版 PC 端主界面：剧场、筛选、排行、新剧、追剧、下载与本地片库" width="100%">
+  <br>
+  <sub><b>PC 桌面端主界面</b> · 聚合剧场、筛选、排行、新剧、追剧、下载与本地片库，支持漫剧 / 真人剧 / AI 剧分类检索与一键播放</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" align="center">
+  <img src="screenshots/showcase-remote-home.jpg" alt="红果手机遥控器主页控制：独立筛选、搜索与浏览" width="100%">
+  <br>
+  <sub><b>手机遥控 · 主页控制</b> · 顶部实时同步电脑播放状态，手机端独立搜剧、筛选与浏览封面，掌上选片零打扰</sub>
+</td>
+<td width="50%" align="center">
+  <img src="screenshots/showcase-remote-player.jpg" alt="红果手机遥控器播放控制：海报、实时弹幕、选集与全能播控" width="100%">
+  <br>
+  <sub><b>手机遥控 · 播放控制</b> · 同屏呈现海报、实时弹幕流与百集选集，进度 / 音量 / 倍速与收藏 / 点赞 / 评论一站直控</sub>
+</td>
+</tr>
+</table>
 
 ---
 
@@ -210,17 +260,6 @@ V5.2.1 完成了跨端共享 **LRU + Singleflight 单飞缓存**、锁与网络 
 | **在线热清理缓存** | 需手动排查 / 重启 | **`24.9 ms` 免重启热清理** | 随手释放缓存空间，历史、收藏、点赞与下载 **100% 保留** |
 | **手机遥控封面体积** | `106.5 KB` | **`17.7 KB`**（**缩小 6.0×**） | 局域网滑图轻快省流，不传音视频流 |
 | **全栈交付质量防线** | — | **1,690+ 项**自动化校验 + **3,824 文件** SHA256 | 后端、网关、桌面 UI、Android 端全栈覆盖核验 |
-
----
-
-### 视频演示
-
-<table>
-<tr>
-<td width="50%" align="center"><a href="https://youtu.be/tJDsPxPQFvc"><img src="https://i.ytimg.com/vi/tJDsPxPQFvc/hqdefault.jpg" alt="播放红果桌面版操作展示视频" width="100%"></a><br><a href="https://youtu.be/tJDsPxPQFvc"><b>▶ 红果桌面版操作展示（YouTube）</b></a></td>
-<td width="50%" align="center"><a href="https://youtu.be/_b2HWrcXNf8"><img src="https://i.ytimg.com/vi/_b2HWrcXNf8/hqdefault.jpg" alt="播放红果桌面版主题展示视频" width="100%"></a><br><a href="https://youtu.be/_b2HWrcXNf8"><b>▶ 21 套主题切换展示（YouTube）</b></a></td>
-</tr>
-</table>
 
 ---
 

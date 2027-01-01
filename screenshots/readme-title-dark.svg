@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="100" viewBox="0 0 900 100" role="img" aria-label="红果桌面版 V5.2.1">
+  <defs>
+    <linearGradient id="hgBrand" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FF8B2E"/>
+      <stop offset="100%" stop-color="#E55A19"/>
+    </linearGradient>
+  </defs>
+  <g transform="translate(205.0, 21.0) scale(0.2900)">
+    <path d="M40,0C17.91,0,0,17.91,0,40v120c0,22.09,17.91,40,40,40h120c22.09,0,40-17.91,40-40h0v-90c0-22.09-17.91-40-40-40h-55.86c-2.65,0-5.2-1.05-7.07-2.93l-21.21-21.21C72.11,2.11,67.02,0,61.72,0h-21.72ZM131.91,123.41l-41.5,26.68c-4.64,2.99-10.83,1.64-13.82-3-1.03-1.61-1.59-3.48-1.59-5.39v-53.37c0-5.52,4.47-10,10-10,1.92,0,3.79.55,5.4,1.58l41.52,26.69c4.64,2.99,5.99,9.18,3,13.82-.77,1.2-1.8,2.23-3,3h0Z" fill="url(#hgBrand)"/>
+  </g>
+  <text x="436.0" y="71" text-anchor="middle"
+        font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC','Hiragino Sans GB','Segoe UI',sans-serif"
+        font-size="62" font-weight="700" letter-spacing="1.5" fill="#F5F5F7">红果桌面版</text>
+  <rect x="607.0" y="37.0" width="88.0" height="34" rx="17"
+        fill="#2F1E13" stroke="#B85A1E" stroke-width="1.5"/>
+  <text x="651.0" y="60.5" text-anchor="middle"
+        font-family="'Segoe UI','SF Pro Display','Microsoft YaHei',sans-serif"
+        font-size="20" font-weight="700" letter-spacing="0.4" fill="#FF984F">V5.2.1</text>
+</svg>

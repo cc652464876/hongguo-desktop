@@ -4,6 +4,12 @@
 
 ## 已上线核心配图
 
+### 首页首屏与卖点视觉
+- `video-demo-operation.jpg`、`video-demo-themes.jpg`：首页顶部双视频演示封面（点击跳转 YouTube 演示视频）。
+- `readme-title-dark.svg`、`readme-title-light.svg`：深浅双主题自适应超大号「红果桌面版 V5.2.1」品牌标题。
+- `readme-highlights-dark.svg`、`readme-highlights-light.svg`：深浅双主题自适应核心卖点标签墙。
+- `showcase-pc-main.jpg`、`showcase-remote-home.jpg`、`showcase-remote-player.jpg`：首页首屏三图预览（PC 桌面端主界面 + 手机遥控主页控制与播放控制）。
+
 ### 双端主视觉 Banner
 - `hero-dual-screen.jpg`：客厅大屏观影 + 手机遥控器实拍合成 Hero Banner（2362×1154）。
 
